@@ -33,3 +33,6 @@ pickle.dump(model, open("gender_model.pkl", "wb"))
 pickle.dump(vectorizer, open("vectorizer.pkl", "wb"))
 
 print("Model Trained Successfully")
+
+# hi
+#heelo
